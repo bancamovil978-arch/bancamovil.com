@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>index.html</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+<div class="w-full bg-slate-50 flex flex-col min-h-screen font-sans overflow-x-hidden">
+    <header class="pt-12 pb-16 text-center bg-gradient-to-r from-[#f8ac1e] via-[#4a360a] to-[#0c1a4b] shadow-lg relative z-10">
+        <div class="w-20 h-20 bg-[#0c1a4b] rounded-3xl flex items-center justify-center shadow-2xl border-2 border-white/30 mx-auto mb-6">
+            <i class="fa-solid fa-plus text-white text-4xl"></i>
+        </div>
+        <h1 class="text-4xl font-extrabold text-white tracking-tighter italic">Capital<span class="text-[#f8ac1e]"> Plus<span class="text-3xl font-bold">+</span></span></h1>
+        <p class="text-[8px] text-white/50 tracking-[0.3em] font-bold mt-2 uppercase">Tu libertad financiera</p>
+    </header>
+
+    <main id="app-viewport" class="flex-1 px-6 pt-8 pb-40 relative z-20"></main>
+
+    <nav id="main-nav" class="hidden bg-white/95 backdrop-blur-xl border-t p-6 pb-10 flex justify-around items-center fixed bottom-0 left-0 right-0 z-50">
+        <button onclick="navegar('inicio')" class="flex flex-col items-center gap-2 text-[#0c1a4b]"><i class="fa-solid fa-house-chimney text-2xl"></i><span class="text-[10px] font-bold uppercase">Inicio</span></button>
+        <button onclick="navegar('perfil')" class="flex flex-col items-center gap-2 text-slate-400"><i class="fa-solid fa-circle-user text-2xl"></i><span class="text-[10px] font-bold uppercase">Cuenta</span></button>
+        <button onclick="cerrarSesion()" class="flex flex-col items-center gap-2 text-rose-500"><i class="fa-solid fa-power-off text-2xl"></i><span class="text-[10px] font-bold uppercase">Salir</span></button>
+    </nav>
+</div>
+
+<div id="modal-aviso" class="hidden fixed inset-0 bg-black/70 backdrop-blur-md z-[100] items-center justify-center p-6 text-slate-800">
+    <div id="modal-contenido" class="bg-white w-full max-w-md rounded-[3rem] p-10 text-center shadow-2xl relative"></div>
+</div>
+    <script src='https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js'></script><script  src="./script.js"></script>
+
+  </body>
+  
+</html>

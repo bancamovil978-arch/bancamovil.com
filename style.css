@@ -1,0 +1,50 @@
+/* Tarjeta más chica y estilizada */
+.card-real {
+    background: linear-gradient(135deg, #0c1a4b 0%, #1e293b 40%, #f8ac1e 100%);
+    width: 85%; /* Tamaño reducido */
+    aspect-ratio: 1.6 / 1;
+    margin: 0 auto;
+    border-radius: 1.5rem;
+    padding: 1.5rem;
+    color: white;
+    box-shadow: 0 20px 30px -10px rgba(0,0,0,0.4);
+    border-top: 1px solid rgba(255,255,255,0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Letras más grandes y negritas */
+.card-real .saldo-txt { 
+    font-size: 3.2rem; /* Letra muy grande para el saldo */
+    font-weight: 900; 
+    letter-spacing: -2px; 
+    line-height: 1; 
+}
+
+.card-real .titular-txt { 
+    font-size: 1.4rem; /* Nombre más visible */
+    font-weight: 800; 
+    text-transform: uppercase;
+    font-style: italic;
+}
+
+.card-real .info-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    opacity: 0.7;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+/* Esconde los botones de Honorarios y Fondeo sin borrar el código */
+button[onclick*="pantallaFondeo"] {
+    display: none !important;
+}
+.animate-fade {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
